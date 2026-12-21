@@ -8,7 +8,7 @@ Institute for Visual & Analytic Computing (VAC), University of Rostock
 
 **WACV 2027** · Exhibited at the **[CVPR 2026 Art Gallery](https://thecvf-art.com/project.php?year=2026&artist=ashwin-nedungadi&id=933)** (Denver) and the **[ECCV 2026 Art Gallery](https://eccv-art-26.github.io/)** (Malmö)
 
-[Project page](https://ashwin-ned.github.io/autoregressive-mosaics/) · [Paper (arXiv)](https://arxiv.org/abs/2608.30751) · Poster (coming soon) · [Video](https://www.youtube.com/watch?v=9_7Cmhajiko) · [Live demo](https://huggingface.co/spaces/ashnedungadi/AutoregressiveMosaics)
+[Project page](https://ashwin-ned.github.io/autoregressive-mosaics/) · [Paper (arXiv)](https://arxiv.org/abs/2608.30751) · [Poster](assets/poster/Autoregressive_Mosaics_WACV2027_Poster.pdf) · [WACV talk](https://www.youtube.com/watch?v=Jc2J3bHYoKM) · [Live demo](https://huggingface.co/spaces/ashnedungadi/AutoregressiveMosaics)
 
 ![Autoregressive Mosaics Banner](results/banner_1920x1080.png)
 
